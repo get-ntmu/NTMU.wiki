@@ -44,7 +44,7 @@ DefaultValue = 2
 ```
 
 # Sections
-The modifications are split into "section", which each define source and destination files, as well as some requirements for that section to be processed. Here are the generic section properties:
+The modifications are split into "sections", which each define source and destination files, as well as some requirements for that section to be processed. Here are the generic section properties:
 
 - `Requires` defines the required options for this section to be processed, with the format: `CheckboxOpt=1,RadioOpt=2`.
 - `MinBuild` and `MaxBuild` define the minimum and maximum Windows build for this section to be processed, respectively.
