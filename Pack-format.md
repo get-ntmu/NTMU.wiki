@@ -108,4 +108,7 @@ This section defines resource files to be imported into existing system files. H
 <System>\<Locale>\shell32.dll.mui = resources\shell32.res
 ```
 
+### Notes
 The file copying rules from the `Files` section also apply to this section, minus the creation of non-existing directories, since non-existent files will cause a failure.
+
+Resources of the type `MUI` will not be applied due to limitations with the Windows resource update API.
