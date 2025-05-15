@@ -6,7 +6,7 @@ Every pack must have this section. This section defines basic metadata about the
 - The properties `Name`, `Author`, and `Version` are all simple strings that are displayed to the user at the top of the program.
 - The `Preview` property is a relative path to an image file that will be displayed in the top right pane.
 - The `Readme` property is a relative path to a plain text file whose contents will be displayed to the user in the left pane.
-- The `MinBuild` and `MaxBuild` properties are non-negative integers that denote the minimum and maximum build of Windows the pack can be applied to, respectively. If the Windows build of the end user does not match this build, the parser will throw an error.
+- The `MinBuild` and `MaxBuild` properties are non-negative integers that denote the minimum and maximum build of Windows the pack can be applied to, respectively. If the Windows build of the end user does not match this build, the pack will fail to load.
 
 None of these options are technically required to load the pack, but it is good practice to include every one of these except for `MinBuild` and `MaxBuild`, unless necessary. Packs without the aforementioned properties in their `Pack` section will be rejected from the official pack repository.
 
