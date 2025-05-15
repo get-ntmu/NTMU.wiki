@@ -96,7 +96,7 @@ This section defines resource files to be imported into existing system files. H
 
 - Any property name that does not match the pre-defined ones (`Requires`, `MinBuild`, etc.) will have its name treated as an absolute file path to the destination of the new resources.Their value will be treated as a relative file path to the file to be grab resources from.
 - The source file can either be a compiled resource file (`.res`) or a Portable Executable (`.exe`, `.dll`, etc.).
-- `<Locale>` in the destination file path will be replaced with the user's locale name (e.g. `en-US`). This is mainly useful for applying icon resources to the MUI file for signed files (e.g. shell32.dll) in versions prior to `SystemResources` (Windows 8 through Windows 10 1809).
+- `<Locale>` in the destination file path will be replaced with the user's locale name (e.g. `en-US`). This is mainly useful for applying icon resources to the MUI file for signed files (e.g. shell32.dll, explorer.exe) where a MUN does not exist.
 - If the destination path starts with `<System>\`, it will be treated as a path to a file in System32, and NTMU will apply resources to the following files:
   - If it exists, `%SystemRoot%\SystemResources\<file>.mun`.
   - If the MUN doesn't exist, `%SystemRoot%\System32\<file>` and/or `%SystemRoot%\SysWOW64\<file>` if they exist.
