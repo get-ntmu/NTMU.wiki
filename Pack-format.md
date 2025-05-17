@@ -110,3 +110,5 @@ This section defines resource files to be imported into existing system files. H
 
 ### Notes
 The file copying rules from the `Files` section also apply to this section, minus the creation of non-existing directories, since non-existent files will cause a failure.
+
+Strings are not individual resources, rather they are stored in groups of 16 in stringtable resources. If you want to replace a single string, you will have to replace the whole table it's contained in, making sure to keep the other items.
