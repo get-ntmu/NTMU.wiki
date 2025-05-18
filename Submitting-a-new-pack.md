@@ -6,6 +6,8 @@ This page will go over the process of submitting a pack to the official NTMU rep
 4. Copy your zipped pack to the folder, with the name format `<id>-<version.zip`. (e.g. the pack `gameux` version `1.0.0` would be `gameux-1.0.0.zip`).
 5. Submit a pull request to the repository. In the PR, you should state your pack's name and what it does.
 
+**NOTE: Dates should be expressed in UTC.**
+
 ## Updating an existing pack
 If you are updating an existing pack, simply:
 1. Add the new version to the pack's folder.
