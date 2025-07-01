@@ -8,6 +8,8 @@ This page will go over the process of submitting a pack to the official NTMU rep
 
 **NOTE: Dates should be expressed in UTC.**
 
+# PLEASE VALIDATE THE JSON FILES BEFORE SUBMITTING YOUR PACK!
+
 ## Updating an existing pack
 If you are updating an existing pack, simply:
 1. Add the new version to the pack's folder.
